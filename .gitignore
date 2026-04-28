@@ -1,0 +1,31 @@
+data/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Large/generated experiment artifacts
+results/models/
+*.npy
+*.npz
+*.pkl
+*.pth
+*.pt
+*.joblib
+*.tar
+*.tar.*
+*.zip
+*.7z
+*.rar
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

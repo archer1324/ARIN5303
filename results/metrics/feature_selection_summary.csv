@@ -1,0 +1,5 @@
+method,dimensions,retention_pct,approx_speedup
+Full Features,2381,100.0,1.0x
+XGBoost,384,16.13,6.20x
+SelectKBest,500,21.0,4.76x
+PCA,100,4.2,23.81x

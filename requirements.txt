@@ -1,0 +1,41 @@
+# Core dependencies for EMBER malware detection and adversarial evasion project
+
+# Data processing and numerical computing
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Machine learning - ensemble and tree-based models
+scikit-learn>=1.0.0
+lightgbm>=3.3.0
+xgboost>=1.5.0
+catboost>=1.0.0
+
+# Deep learning
+torch>=1.9.0
+torchvision>=0.10.0
+
+# Malware detection framework
+ember>=0.3.0
+lief==0.9.0
+
+# Hyperparameter optimization
+optuna>=3.0.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+shap>=0.44.0
+
+# Jupyter and notebooks
+jupyter>=1.0.0
+ipython>=7.0.0
+notebook>=6.4.0
+
+# Utilities
+tqdm>=4.60.0
+joblib>=1.0.0
+pyyaml>=5.4.0
+
+# Optional: For advanced deep learning (uncomment if using HGConv)
+# tensorflow>=2.8.0
